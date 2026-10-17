@@ -1,0 +1,48 @@
+.blog{
+    padding-top: 6.7rem;
+    .blog-title{
+        margin-bottom: 6.9rem;
+    }
+    .separator{
+        border-bottom: 2px solid $pink;
+        padding-bottom: 1rem;
+        @media(min-width:376px){
+            padding-bottom: 0.4rem;
+        }
+        @media(min-width:992px){
+            padding-bottom: 2.8rem;
+        }
+    }
+    .blog-image{
+        overflow: hidden;
+            &:hover{
+                img{
+                    transform: scale(1.1);
+                }
+            }
+            img{
+                transition: 0.5s linear;
+                display: block;
+                width: 100%;
+            }
+    }
+    .blog-info{
+        margin: 0 auto;
+        left: 5%;
+        right: 5%;
+        padding: 0.6rem 2.5rem 3rem 2.5rem;
+        top: 67%;
+        .blog-date{
+            font-size: 1.4rem;
+            line-height: 2.6rem;
+            @media(min-width:376px){
+                line-height: 4.6rem;
+            }
+            font-family: $font-playfair;
+            font-style: italic;
+        }
+        .blog-paragraph{
+
+        }
+    }
+}

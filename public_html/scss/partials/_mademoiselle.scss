@@ -1,0 +1,79 @@
+.mademoiselle{
+    .mademoiselle-title{
+        padding: 12.7rem 0 7.5rem;
+    }
+    .separator{
+        border-bottom: 2px solid $pink;
+        padding-bottom: 1rem;
+        @media(min-width:376px){
+            padding-bottom: 2.8rem;
+        }
+    }
+    .mademoiselle-member{
+        padding: 3.7rem 4.5rem;
+        @media(min-width:768px){
+            padding: 5.7rem 6.5rem;
+        }
+        @media(min-width:1200px){
+            padding: 8.7rem 9.5rem;
+        }
+        border: 2px solid $pink;
+        .mademoiselle-member-image{
+            display: block;
+            overflow: hidden;
+            &:hover{
+                img{
+                    transform: scale(1.1);
+                }
+            }
+            img{
+                transition: 0.5s linear;
+                display: block;
+                width: 100%;
+            }
+        }
+        .mademoiselle-member-name{
+            letter-spacing: 0%;
+            margin-bottom: 1.7rem;
+        }
+        .mademoiselle-member-info{
+            line-height: 2.8rem;
+            letter-spacing: 0%;
+            display: -webkit-box;
+            -webkit-line-clamp: 5;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            @media(min-width:1200px){
+                display: block;
+            }
+
+        }
+    }
+    .owl-dots{
+        position: absolute;
+        bottom: 3%;
+        @media(min-width:992px){
+            bottom: 18%;
+        }
+        @media(min-width:1200px){
+            bottom: 20%;
+        }
+        left: 50%;
+        .owl-dot{
+            span{
+                background-color: rgba(208, 182, 182, 0.4);
+                width: 18.4px;
+                height: 6px;
+                margin: 0 9px;
+                border-radius: 0%;
+            }
+            &.active,
+            &:hover {
+                span{
+                    background-color: rgba(208, 182, 182, 1);
+                }
+            }
+        }
+    }
+}
+

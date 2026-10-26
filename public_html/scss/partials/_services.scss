@@ -64,7 +64,7 @@
             }
         }
     }
-    .services-data:nth-child(odd){
+    .services-data:nth-of-type(even){
         .services-item{
             background-color: rgba(236, 217, 217, 0.7);
         }

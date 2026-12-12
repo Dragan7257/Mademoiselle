@@ -11681,6 +11681,9 @@ header .navbar-nav .nav-link {
 .herro-section.herro-bg {
   padding: 25.2rem 0;
 }
+.herro-section.herro-bg-link {
+  padding: 19.5rem 0;
+}
 
 .blog {
   padding-top: 6.7rem;
@@ -11702,37 +11705,63 @@ header .navbar-nav .nav-link {
     padding-bottom: 2.8rem;
   }
 }
-.blog .blog-image {
+.blog .blog-item {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+@media (min-width: 1200px) {
+  .blog .blog-item {
+    margin-top: 0px;
+    margin-bottom: 116px;
+  }
+}
+.blog .blog-item .blog-image {
   overflow: hidden;
 }
-.blog .blog-image:hover img {
+.blog .blog-item .blog-image:hover img {
   transform: scale(1.1);
 }
-.blog .blog-image img {
+.blog .blog-item .blog-image img {
   transition: 0.5s linear;
   display: block;
   width: 100%;
 }
-.blog .blog-info {
+.blog .blog-item .blog-info {
   margin: 0 auto;
   left: 5%;
   right: 5%;
   padding: 0.6rem 2.5rem 3rem 2.5rem;
   top: 67%;
 }
-.blog .blog-info .blog-date {
+.blog .blog-item .blog-info .blog-date {
   font-size: 1.4rem;
   line-height: 2.6rem;
 }
 @media (min-width: 376px) {
-  .blog .blog-info .blog-date {
+  .blog .blog-item .blog-info .blog-date {
     line-height: 4.6rem;
   }
 }
-.blog .blog-info .blog-date {
+.blog .blog-item .blog-info .blog-date {
   font-family: "Playfair Display", serif;
   font-style: italic;
 }
+.blog .pagination {
+  padding: 6rem 0 2.6rem;
+  --bs-border-color: none;
+}
+.blog .pagination .page-item {
+  padding: 0 10px;
+}
+.blog .pagination .page-link {
+  background-color: white;
+  color: black;
+  font-weight: 500;
+}
+.blog .pagination .page-link.active {
+  font-weight: 700;
+}
+
 .services {
   padding-top: 17.4rem;
 }
@@ -11934,6 +11963,203 @@ footer .copyright {
   line-height: 2.8rem;
   letter-spacing: 0%;
   font-weight: 300;
+}
+
+.service-single-section .service-single-data h3, .service-single-section .service-single-data .h3 {
+  font-size: 32px;
+}
+@media (min-width: 992px) {
+  .service-single-section .service-single-data h3, .service-single-section .service-single-data .h3 {
+    font-size: 38px;
+  }
+}
+@media (min-width: 1200px) {
+  .service-single-section .service-single-data h3, .service-single-section .service-single-data .h3 {
+    font-size: 44px;
+  }
+}
+.service-single-section .service-single-data .herro-info .herro-categories a, .service-single-section .service-single-data .herro-info .herro-categories .herro-date {
+  font-size: 1.4rem;
+  line-height: 4.6rem;
+  letter-spacing: 10%;
+  font-family: "Playfair Display", serif;
+}
+.service-single-section .service-single-data .herro-info .herro-categories .herro-date {
+  font-weight: 500;
+  font-style: italic;
+}
+.service-single-section .service-single-data .herro-info .herro-categories a {
+  font-weight: 700;
+}
+.service-single-section p {
+  font-weight: 300;
+  font-size: 1.8rem;
+  line-height: 2.6rem;
+  letter-spacing: 0%;
+  font-family: "Lato", sans-serif;
+}
+
+.single-blog-content .single-blog-data p {
+  font-weight: 300;
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  letter-spacing: 0%;
+  font-family: "Lato", sans-serif;
+}
+.single-blog-content .blog-single-tag .tags-label {
+  font-weight: 500;
+  font-size: 1.4rem;
+  line-height: 4.6rem;
+  letter-spacing: 10%;
+  font-style: italic;
+  font-family: "Playfair Display", serif;
+}
+
+@media (min-width: 992px) {
+  .herro-section .herro-title.error {
+    font-size: 60px;
+  }
+}
+.herro-section .herro-link {
+  margin-top: 5.9rem;
+}
+.herro-section .herro-link:hover {
+  background-color: rgba(230, 25, 156, 0.3);
+}
+
+.info-section .info-data {
+  padding: 7.4rem 0;
+}
+.info-section .info-data p {
+  font-size: 1.4rem;
+}
+
+.contact-section {
+  padding: 10.8rem 0 10.1rem;
+}
+.contact-section .contact-form-data .contact-form-title {
+  margin-bottom: 3.4rem;
+}
+@media (min-width: 992px) {
+  .contact-section .contact-form-data .contact-form-title {
+    font-size: 30px;
+  }
+}
+.contact-section .contact-form-data .form-group {
+  margin-bottom: 1.4rem;
+}
+.contact-section .contact-form-data .form-group:last-child {
+  margin-top: 2.2rem;
+}
+.contact-section .contact-form-data .form-group .form-control {
+  background-color: rgb(245, 245, 245);
+  line-height: 2.8rem;
+  font-size: 1.4rem;
+  font-weight: 300;
+  font-family: "Lato", sans-serif;
+  letter-spacing: 0%;
+  border: none;
+}
+.contact-section .contact-form-data .form-group .btn {
+  line-height: 2.4rem;
+  font-size: 1.4rem;
+  font-family: "Lato", sans-serif;
+  letter-spacing: 10%;
+}
+.contact-section .contact-form-data .form-group .btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+.contact-section .contact-map iframe {
+  width: 100%;
+  height: 50.9rem;
+}
+
+.about-section {
+  padding: 9.2rem 0 0rem;
+}
+.about-section .about-data h3, .about-section .about-data .h3 {
+  margin-bottom: 1.9rem;
+  line-height: 5.3rem;
+  font-size: 4.4rem;
+  letter-spacing: 0%;
+}
+.about-section .about-data p {
+  line-height: 2.6rem;
+  font-size: 1.8rem;
+  font-family: "Lato", sans-serif;
+  letter-spacing: 0%;
+  margin-bottom: 2.9rem;
+}
+.about-section .about-blog-data .form-group {
+  margin-bottom: 3.8rem;
+  font-family: "Playfair Display", serif;
+}
+.about-section .about-blog-data .form-group .form-control {
+  font-style: italic;
+  font-size: 1.4rem;
+  line-height: 2rem;
+  letter-spacing: 10%;
+  line-height: 2rem;
+}
+.about-section .about-blog-data .blog-item {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+@media (min-width: 992px) {
+  .about-section .about-blog-data .blog-item {
+    margin-top: 0px;
+    margin-bottom: 86px;
+  }
+}
+@media (min-width: 1200px) {
+  .about-section .about-blog-data .blog-item {
+    margin-top: 0px;
+    margin-bottom: 106px;
+  }
+}
+.about-section .about-blog-data .blog-item .blog-image {
+  overflow: hidden;
+}
+.about-section .about-blog-data .blog-item .blog-image:hover img {
+  transform: scale(1.1);
+}
+.about-section .about-blog-data .blog-item .blog-image img {
+  transition: 0.5s linear;
+  display: block;
+  width: 100%;
+}
+.about-section .about-blog-data .blog-item .blog-info {
+  margin: 0 auto;
+  left: 5%;
+  right: 5%;
+  padding: 0.6rem 2.5rem 3rem 2.5rem;
+  top: 67%;
+}
+@media (min-width: 768px) {
+  .about-section .about-blog-data .blog-item .blog-info {
+    top: 80%;
+  }
+}
+@media (min-width: 992px) {
+  .about-section .about-blog-data .blog-item .blog-info {
+    top: 67%;
+  }
+}
+.about-section .about-blog-data .blog-item .blog-info .blog-date {
+  font-size: 1.4rem;
+  line-height: 2.6rem;
+}
+@media (min-width: 376px) {
+  .about-section .about-blog-data .blog-item .blog-info .blog-date {
+    line-height: 4.6rem;
+  }
+}
+.about-section .about-blog-data .blog-item .blog-info .blog-date {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+}
+.about-section .about-blog-data .blog-item .blog-info .blog-paragraph {
+  font-size: 16px;
 }
 
 /*# sourceMappingURL=theme.css.map */

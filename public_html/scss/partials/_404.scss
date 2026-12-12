@@ -1,0 +1,15 @@
+.herro-section{
+    .herro-title.error{
+        @media(min-width:992px){
+            font-size: 60px;
+        }
+    }
+    .herro-link{
+        margin-top: 5.9rem;
+        &:hover{
+            background-color: rgba(230, 25, 156, 0.3);
+
+        }
+    }
+}
+
